@@ -1,0 +1,46 @@
+@import "tailwindcss";
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+/* Custom XP theme overrides */
+body {
+  @apply overflow-hidden select-none;
+  background-color: #008080;
+}
+
+/* XP Style Scrollbar */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border: 1px solid #008080;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border: 2px solid #ffffff;
+  border-right-color: #008080;
+  border-bottom-color: #008080;
+}
+
+/* Custom XP UI classes */
+.xp-window-shadow {
+  box-shadow: 2px 2px 0px rgba(0,0,0,0.5);
+}
+
+.xp-button {
+  @apply border-2 border-white border-r-gray-600 border-b-gray-600 
+         bg-[#c0c0c0] px-2 py-0.5 text-sm;
+}
+
+.xp-button:active {
+  @apply border-gray-600 border-r-white border-b-white;
+}
+
+.xp-inset {
+  @apply border-2 border-gray-600 border-r-white border-b-white bg-white;
+}

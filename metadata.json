@@ -1,0 +1,5 @@
+{
+  "name": "WinXP Web",
+  "description": "A full-stack Windows XP desktop clone with persistent file storage and AI Clippy assistant.",
+  "requestFramePermissions": []
+}
